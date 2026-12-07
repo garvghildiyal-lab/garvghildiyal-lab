@@ -38,6 +38,8 @@ I am currently focused on improving my **Python**, **Data Structures & Algorithm
 - GitHub
 - Docker
 - VS Code
+- MySQL
+- Google Antigravity
 
 ### 🤖 Currently Exploring
 
